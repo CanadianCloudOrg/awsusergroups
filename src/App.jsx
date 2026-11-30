@@ -87,6 +87,14 @@ function FeaturedCommunity() {
 function Tools() {
   return <section id="build" className="section tools-section"><div className="wrap">
     <div className="section-heading"><div><p className="eyebrow">Made by the community</p><h2>Good ideas deserve<br /> to be shared.</h2></div><p>Useful tools created by community members.<br /> Try them, put them to work, and pass them on.</p></div>
+    <article className="community-day-promo">
+      <div>
+        <h3>Bring AWS Community Day to your city</h3>
+        <p>Choose your own event website address, like <strong>yourcity.awsday.ca</strong>. Collect and manage signups from speakers, volunteers, and sponsors in one place. Your team stays in control.</p>
+        <p>Built by AWS community members with years of experience running events, for fellow user group leaders.</p>
+      </div>
+      <ExternalLink href="https://awsday.ca/" className="button">Explore AWSDay.ca</ExternalLink>
+    </article>
     <div className="tools-grid">
       <article className="tool-card"><div className="tool-visual genie"><img src={buildGenie} alt="Build Genie logo" loading="lazy" /></div><div className="tool-copy"><span className="category">CLOUD BUILDING</span><h3>Build Genie</h3><p>A cloud sidekick from the Vancouver AWS community. Describe what you want to build, explore the architecture and reasoning, and generate Terraform code to get started.</p><ExternalLink href="https://partyrock.aws/u/Cloudaws/mt8_7y8ZO/Cloud-Solution-Build-Genie" className="text-link">Try Build Genie for free <ArrowUpRight size={19} /></ExternalLink></div></article>
       <article className="tool-card"><div className="tool-visual feijoa"><img src={feedbackFeijoa} alt="Feedback Feijoa logo" loading="lazy" /></div><div className="tool-copy"><span className="category">BETTER EVENTS</span><h3>Feedback Feijoa</h3><p>Find out what landed with your audience. Collect anonymous session feedback at meetups and Community Days, see event analytics, and share reports with your speakers and team.</p><ExternalLink href="https://www.feedbackfeijoa.com/" className="text-link">Try Feedback Feijoa for free <ArrowUpRight size={19} /></ExternalLink></div></article>
