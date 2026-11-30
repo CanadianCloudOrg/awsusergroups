@@ -90,10 +90,10 @@ function Tools() {
     <article className="community-day-promo">
       <div>
         <h3>Bring AWS Community Day to your city</h3>
-        <p>Choose your own event website address, like <strong>yourcity.awsday.ca</strong>. Collect and manage signups from speakers, volunteers, and sponsors in one place. Your team stays in control.</p>
+        <p>Choose your own event website address, like <strong>yourcity.awsday.org</strong>. Collect and manage signups from speakers, volunteers, and sponsors in one place. Your team stays in control.</p>
         <p>Built by AWS community members with years of experience running events, for fellow user group leaders.</p>
       </div>
-      <ExternalLink href="https://awsday.ca/" className="button">Explore AWSDay.ca</ExternalLink>
+      <ExternalLink href="https://awsday.org/" className="button">Explore AWSDay.org</ExternalLink>
     </article>
     <div className="tools-grid">
       <article className="tool-card"><div className="tool-visual genie"><img src={buildGenie} alt="Build Genie logo" loading="lazy" /></div><div className="tool-copy"><span className="category">CLOUD BUILDING</span><h3>Build Genie</h3><p>A cloud sidekick from the Vancouver AWS community. Describe what you want to build, explore the architecture and reasoning, and generate Terraform code to get started.</p><ExternalLink href="https://partyrock.aws/u/Cloudaws/mt8_7y8ZO/Cloud-Solution-Build-Genie" className="text-link">Try Build Genie for free <ArrowUpRight size={19} /></ExternalLink></div></article>
